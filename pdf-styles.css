@@ -1,0 +1,213 @@
+/* Estilos para el PDF de la guía */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #2c3e50;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #34495e;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #7f8c8d;
+}
+
+code {
+  background-color: #f8f9fa;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: #e74c3c;
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  overflow-x: auto;
+  border-left: 4px solid #3498db;
+}
+
+pre code {
+  background-color: transparent;
+  color: #ecf0f1;
+  padding: 0;
+}
+
+blockquote {
+  border-left: 4px solid #3498db;
+  margin: 20px 0;
+  padding: 10px 20px;
+  background-color: #ecf0f1;
+  font-style: italic;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #bdc3c7;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.emoji {
+  font-size: 1.2em;
+}
+
+/* Estilos para secciones especiales */
+.important {
+  background-color: #fff3cd;
+  border: 1px solid #ffeaa7;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 15px 0;
+}
+
+.success {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 15px 0;
+}
+
+.warning {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 15px 0;
+}
+
+/* Estilos para código inline */
+.inline-code {
+  background-color: #f8f9fa;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: #e74c3c;
+  font-size: 0.9em;
+}
+
+/* Estilos para listas de verificación */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li:before {
+  content: "✅ ";
+  margin-right: 10px;
+}
+
+/* Estilos para secciones de código */
+.code-section {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.code-section h4 {
+  margin-top: 0;
+  color: #495057;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 5px;
+}
+
+/* Estilos para notas */
+.note {
+  background-color: #e7f3ff;
+  border-left: 4px solid #007bff;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.note:before {
+  content: "💡 ";
+  font-weight: bold;
+}
+
+/* Estilos para pasos numerados */
+.step {
+  counter-increment: step-counter;
+}
+
+.step:before {
+  content: counter(step-counter) ". ";
+  font-weight: bold;
+  color: #007bff;
+}
+
+.steps {
+  counter-reset: step-counter;
+}
+
+/* Estilos para tablas de contenido */
+.toc {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.toc h2 {
+  margin-top: 0;
+  color: #495057;
+}
+
+.toc ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.toc li {
+  margin: 5px 0;
+}
+
+.toc a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+
+
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca - Gestión de Libros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <i class="fas fa-book"></i>
+        <span>Biblioteca</span>
+      </div>
+      <div class="nav-menu">
+        <button class="nav-btn active" data-view="home">
+          <i class="fas fa-home"></i>
+          <span>Inicio</span>
+        </button>
+        <button class="nav-btn" data-view="books">
+          <i class="fas fa-list"></i>
+          <span>Libros</span>
+        </button>
+        <button class="nav-btn" data-view="add">
+          <i class="fas fa-plus"></i>
+          <span>Agregar</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="main">
+    <!-- Home View -->
+    <div class="view active" id="home-view">
+      <div class="view-container">
+        <div class="hero">
+          <h1 class="hero-title">Biblioteca</h1>
+          <p class="hero-subtitle">Gestiona tu colección de libros de manera simple</p>
+          
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-number" id="total-books">0</div>
+              <div class="stat-label">Libros</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" id="total-authors">0</div>
+              <div class="stat-label">Autores</div>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-view="books">
+              <i class="fas fa-list"></i>
+              Ver Libros
+            </button>
+            <button class="btn btn-outline" data-view="add">
+              <i class="fas fa-plus"></i>
+              Agregar Libro
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Books View -->
+    <div class="view" id="books-view">
+      <div class="view-container">
+        <div class="view-header">
+          <h2 class="view-title">Libros</h2>
+          <div class="view-actions">
+            <div class="search-box">
+              <i class="fas fa-search"></i>
+              <input type="text" id="search-input" placeholder="Buscar..." />
+            </div>
+            <button id="reload-btn" class="btn btn-outline">
+              <i class="fas fa-sync-alt"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div class="content">
+          <div class="table-container">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Título</th>
+                  <th>Autor</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="books-tbody">
+                <tr class="loading-row">
+                  <td colspan="4" class="loading-cell">
+                    <div class="loading">
+                      <i class="fas fa-spinner fa-spin"></i>
+                      <span>Cargando...</span>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add Book View -->
+    <div class="view" id="add-view">
+      <div class="view-container">
+        <div class="view-header">
+          <h2 class="view-title">Agregar Libro</h2>
+        </div>
+        
+        <div class="content">
+          <div class="form-container">
+            <form id="book-form" class="form">
+              <input type="hidden" id="book-id" />
+              
+              <div class="form-group">
+                <label for="titulo" class="form-label">Título</label>
+                <input 
+                  id="titulo" 
+                  name="titulo" 
+                  placeholder="Ingresa el título del libro" 
+                  class="form-input"
+                  required 
+                />
+              </div>
+              
+              <div class="form-group">
+                <label for="autorId" class="form-label">Autor</label>
+                <select id="autorId" name="autorId" class="form-select" required>
+                  <option value="">Selecciona un autor</option>
+                </select>
+              </div>
+              
+              <div class="form-actions">
+                <button type="submit" id="save-btn" class="btn btn-primary">
+                  <i class="fas fa-save"></i>
+                  <span id="save-text">Guardar</span>
+                </button>
+                <button type="button" id="reset-btn" class="btn btn-outline">
+                  <i class="fas fa-times"></i>
+                  Limpiar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Messages -->
+  <div id="message-container" class="message-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
